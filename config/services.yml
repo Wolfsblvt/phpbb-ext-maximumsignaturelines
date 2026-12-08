@@ -2,9 +2,7 @@ services:
     wolfsblvt.maximumsignaturelines.listener:
         class: wolfsblvt\maximumsignaturelines\event\listener
         arguments:
-            - @path_helper
-            - @template
-            - @user
-            - @config
+            - '@config'
+            - '@user'
         tags:
             - { name: event.listener }
