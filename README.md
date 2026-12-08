@@ -15,7 +15,7 @@ phpBB 3.3 and the PHP version named in `composer.json`. Tested on phpBB 3.3.19 w
 
 ## Status
 
-Version 2.0.0-dev. It was written fresh for phpBB 3.3 and does not need the old `wolfsblvt/core` extension. Upgrading a board that still has the 3.1 version enabled has not been tested: disable and delete the old version's data first.
+Version 2.0.0-dev. It was written fresh for phpBB 3.3 and does not need the old `wolfsblvt/core` extension. There is no upgrade path from the 3.1 version. If a board still has it, disable it and delete its data in **Manage extensions** before installing this one.
 
 English and German are included.
 
