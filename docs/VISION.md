@@ -18,6 +18,6 @@ unknown. In 2026 it was written afresh for phpBB 3.3.
 
 ## What it should be
 
-A small, self-contained extension that does one thing on a stock phpBB board: an administrator chooses a line limit, and
-a signature that exceeds it is refused with a message saying how many lines it has and how many are allowed. It needs no
-core edits and nothing specific to any one forum.
+A small, self-contained extension that does one thing on a stock phpBB board: an administrator chooses a line limit,
+members see it on the signature page, and a signature that exceeds it is refused with a message saying how many lines
+it has and how many are allowed. It needs no core edits and nothing specific to any one forum.
